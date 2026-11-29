@@ -1,10 +1,8 @@
+cafe.github.com
+collector.github.com
 analytics.cloud.unity3d.com
 perf.cloud.unity3d.com
 perf-events.cloud.unity3d.com
-cafe.github.com
-collector.github.com
--.dc.services.visualstudio.com
--.rt.services.visualstudio.com
 -.copilot-telemetry-service.githubusercontent.com
 -.copilot-telemetry.githubusercontent.com
 -.crashlyticsreports-pa.googleapis.com
@@ -12,3 +10,5 @@ collector.github.com
 -.firebaselogging-pa.googleapis.com
 -.firebaselogging.googleapis.com
 -.update.crashlytics.com
+-.dc.services.visualstudio.com
+-.rt.services.visualstudio.com
